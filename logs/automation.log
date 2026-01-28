@@ -1,0 +1,19 @@
+19:57:11.964 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Starting TC001_AccountRegistrationTest ******
+19:57:12.098 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Clicked on My Account Link ******
+19:57:13.076 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Clicked on Register Link ******
+19:57:13.080 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Providing Customer Details ******
+19:57:14.650 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Validating Expected Message ******
+19:57:14.684 [main] ERROR testCases.TC001_AccountRegistrationTest - Test Failed
+19:57:14.690 [main] DEBUG testCases.TC001_AccountRegistrationTest - Debug logs...
+19:59:30.995 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Starting TC001_AccountRegistrationTest ******
+19:59:31.165 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Clicked on My Account Link ******
+19:59:31.890 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Clicked on Register Link ******
+19:59:31.892 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Providing Customer Details ******
+19:59:33.531 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Validating Expected Message ******
+19:59:33.581 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Finished TC001_AccountRegistrationTest ******
+20:00:02.742 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Starting TC001_AccountRegistrationTest ******
+20:00:02.901 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Clicked on My Account Link ******
+20:00:04.784 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Clicked on Register Link ******
+20:00:04.794 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Providing Customer Details ******
+20:00:10.218 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Validating Expected Message ******
+20:00:10.282 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Finished TC001_AccountRegistrationTest ******
